@@ -39,24 +39,20 @@ Levi,Emily,Danielle,,Ari,Reuben
 
 ## Hosting on GitHub Pages
 
-### Option 1: Simple Upload
-1. Create a new repository on GitHub
-2. Upload the `index.html` file
-3. Go to repository Settings → Pages
-4. Select "Deploy from a branch" and choose `main` branch
-5. Your site will be available at `https://yourusername.github.io/repository-name`
+This site is published from the `main` branch root with GitHub Pages and served at [https://groups.agoldschmidt.com](https://groups.agoldschmidt.com).
 
-### Option 2: Clone and Push
-1. Clone this repository
-2. Create a new repository on GitHub
-3. Push the files to your new repository
-4. Enable GitHub Pages in repository settings
+The custom domain is set by the `CNAME` file in the repository root. DNS for `groups.agoldschmidt.com` is a CNAME to `avigoldschmidt.github.io`.
 
-### Option 3: Fork and Deploy
-1. Fork this repository
-2. Go to your fork's Settings → Pages
-3. Enable GitHub Pages
-4. Your site will be available at `https://yourusername.github.io/groups`
+Asset paths in `index.html` are relative (`script.js`), so the app loads from `/` on the custom subdomain.
+
+### Local preview
+Open `index.html` in a browser, or serve the repository root:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
 
 ## Technical Details
 
